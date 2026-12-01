@@ -9,6 +9,7 @@ This pipeline **fetches and caches** public data. Raw API payloads in `data/raw/
 | DE installed power | Energy-Charts `GET /v2/installed_power` | CC BY 4.0 | Energy-Charts.info (Fraunhofer ISE) |
 | Natural gas Europe, SA coal, Brent | World Bank Pink Sheet monthly XLSX | CC BY 4.0 (World Bank) | World Bank Commodity Price Data (The Pink Sheet) |
 | USD per EUR | ECB Data Portal `EXR/M.USD.EUR.SP00.A` | ECB free reuse | European Central Bank |
+| Second source for checks only (v0.2.0): DE-LU DA price (4169), grid load (410), residual load (4359), PV (4068), wind onshore (4067), wind offshore (1225) | SMARD chart_data API `https://www.smard.de/app/chart_data/{filter}/{region}/...` | CC BY 4.0 ([Datennutzung](https://www.smard.de/home/datennutzung)); wholesale-price licensing under review (HEDWIG) | Bundesnetzagentur \| SMARD.de - raw data not redistributed |
 | EUA auction average (proxy) | `data/reference/eua_dehst_annual.csv` | Official public DEHSt figures | DEHSt / EEX |
 
 ## Licence gate

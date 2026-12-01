@@ -1,6 +1,6 @@
 """epmdata — reproducible public European power-market data pipeline."""
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 from epmdata.assemble import build_hourly_panel, build_monthly_drivers, run_pipeline
 from epmdata.validate import validate_hourly_panel, validate_monthly_drivers

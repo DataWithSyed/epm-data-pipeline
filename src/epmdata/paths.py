@@ -9,4 +9,4 @@ PROCESSED = DATA / "processed"
 REFERENCE = DATA / "reference"
 RESULTS = ROOT / "results"
 
-USER_AGENT = "epm-data-pipeline/0.1 (+https://github.com/DataWithSyed/epm-data-pipeline; research)"
+USER_AGENT = "epm-data-pipeline/0.2 (+https://github.com/DataWithSyed/epm-data-pipeline; research)"

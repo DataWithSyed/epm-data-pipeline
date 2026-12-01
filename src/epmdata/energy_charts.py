@@ -65,12 +65,14 @@ def _parse_v2_frame(payload: dict, value_map: dict[str, str]) -> pd.DataFrame:
     if not rows:
         return pd.DataFrame()
     df = pd.DataFrame(rows)
-    df["timestamp"] = pd.to_datetime(df["timestamp"], utc=False)
-    # timestamps are Europe/Berlin wall times with offset; localize consistently
-    if df["timestamp"].dt.tz is None:
-        df["timestamp"] = df["timestamp"].dt.tz_localize(TZ, ambiguous="infer", nonexistent="shift_forward")
+    ts = df["timestamp"]
+    if ts.astype(str).str.contains(r"(?:[+-]\d{2}:?\d{2}|Z)$", regex=True).all():
+        # Offset-aware ISO strings. Parse via UTC: a chunk spanning a DST change mixes
+        # +01:00 and +02:00 offsets, which v0.1 parsed to object dtype and crashed on.
+        df["timestamp"] = pd.to_datetime(ts, utc=True).dt.tz_convert(TZ)
     else:
-        df["timestamp"] = df["timestamp"].dt.tz_convert(TZ)
+        # naive Europe/Berlin wall times
+        df["timestamp"] = pd.to_datetime(ts).dt.tz_localize(TZ, ambiguous="infer", nonexistent="shift_forward")
     return df.set_index("timestamp").sort_index()
 
 

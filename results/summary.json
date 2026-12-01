@@ -17,7 +17,7 @@
   },
   "monthly": {
     "months": 3,
-    "gas_usd_mmbtu_last": 25.42,
+    "gas_usd_mmbtu_last": 28.5,
     "eua_eur_t_last": 76.02,
     "da_price_mean_overall": 143.86908366935484,
     "n_rows": 3,
@@ -36,16 +36,16 @@
     "da_price_max_eur_mwh": 697.31,
     "negative_price_hour_share_pct": 5.15,
     "months": 3,
-    "last_month": "2026-09",
-    "last_gas_usd_mmbtu": 25.42,
-    "last_gas_eur_mwh_th": 75.34,
+    "last_month": "2026-10",
+    "last_gas_usd_mmbtu": 28.5,
+    "last_gas_eur_mwh_th": 86.81,
     "last_eua_eur_t": 76.02,
-    "last_da_price_mean_eur_mwh": 144.82,
-    "installed_solar_ac_gw_latest": 120.56,
+    "last_da_price_mean_eur_mwh": 159.89,
+    "installed_solar_ac_gw_latest": 121.69,
     "installed_period_latest": "2026-01-01T00:00:00+01:00",
-    "installed_wind_onshore_gw_latest": 71.77,
-    "residual_load_mean_mw": 23136.8,
-    "residual_load_min_mw": -13991.3,
+    "installed_wind_onshore_gw_latest": 72.46,
+    "residual_load_mean_mw": 22887.7,
+    "residual_load_min_mw": -12890.6,
     "residual_load_max_mw": 59477.8
   }
 }
